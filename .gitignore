@@ -1,0 +1,5 @@
+# Qoder Sites local descriptor (contains deployment metadata)
+*.qoder.site
+
+# Local deployment output; the site source is index.html at the repo root
+dist/
